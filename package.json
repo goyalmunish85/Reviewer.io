@@ -1,0 +1,20 @@
+{
+  "name": "gitlab-mr-bot-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Root workspace for GitLab MR Automation Bot",
+  "scripts": {
+    "prepare": "husky",
+    "format": "prettier --write \"**/*.{js,jsx,ts,tsx,css,md,json}\""
+  },
+  "lint-staged": {
+    "**/*.{js,jsx,ts,tsx,css,md,json}": [
+      "prettier --write"
+    ]
+  },
+  "devDependencies": {
+    "husky": "^9.0.11",
+    "lint-staged": "^15.2.2",
+    "prettier": "^3.2.5"
+  }
+}
